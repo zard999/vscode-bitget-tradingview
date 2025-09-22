@@ -3,13 +3,13 @@
     "displayName": "BitGet Tradingview",
     "description": "Display BitGet trading pairs price in VSCode status bar",
     "version": "0.0.5",
-    "publisher": "ocean",
+    "publisher": "zard999",
     "engines": {
         "vscode": "^1.75.0"
     },
     "repository": {
         "type": "git",
-        "url": "https://github.com/ocean2811/vscode-bitget-tradingview.git"
+        "url": "https://github.com/zard999/vscode-bitget-tradingview.git"
     },
     "categories": [
         "Other"
