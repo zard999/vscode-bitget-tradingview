@@ -34,7 +34,7 @@
 {
     "bitgetTradingview.pairs": ["BTCUSDT", "ETHUSDT"],  // 要监控的交易对
     "bitgetTradingview.displayMode": "row",                // 显示模式：row（横向排列）或 carousel（轮播）
-    "bitgetTradingview.carouselInterval": 5000,             // 轮播间隔时间（毫秒）
+    "bitgetTradingview.carouselInterval": 2000,             // 轮播间隔时间（毫秒）
     "bitgetTradingview.abbreviation": "disable"             // 是否启用缩写显示
 }
 ```

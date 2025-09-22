@@ -246,17 +246,17 @@ function updateStatusBarItem(pair: string) {
 }
 
 function setupInterval() {
-
+  const config = getConfig();
   // Clear existing ping interval if any
   if (pingInterval) {
     clearInterval(pingInterval);
   }
 
   // Setup new ping interval
-  // 每30秒发送一次ping消息
+  // 每2秒发送一次ping消息
   pingInterval = setInterval(() => {
     refreshPrices();
-  }, 5000);
+  }, config.carouselInterval || 2000);
 }
 export function deactivate() {
   stopMonitoring();
