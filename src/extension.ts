@@ -130,7 +130,7 @@ function makeAbbrLib(config: { pairs: string[], abbreviation: string }): Map<str
 function getConfig() {
   const config = vscode.workspace.getConfiguration('bitgetTradingview');
   return {
-    pairs: config.get<string[]>('pairs', ["BTC-USDT-SWAP", "ETH-USDT-SWAP"]),
+    pairs: config.get<string[]>('pairs', ["BTCUSDT", "ETHUSDT"]),
     displayMode: config.get<'row' | 'carousel'>('displayMode', 'row'),
     carouselInterval: config.get<number>('carouselInterval', 5000),
     abbreviation: config.get<'enable' | 'disable'>('abbreviation', 'disable')

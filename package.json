@@ -35,10 +35,10 @@
                         "type": "string"
                     },
                     "default": [
-                        "BTC-USDT-SWAP",
-                        "ETH-USDT-SWAP"
+                        "BTCUSDT",
+                        "ETHUSDT"
                     ],
-                    "description": "The currency pairs to monitor (e.g. BTC-USDT-SWAP, ETH-USDT)"
+                    "description": "The currency pairs to monitor (e.g. BTCUSDT, ETHUSDT)"
                 },
                 "bitgetTradingview.displayMode": {
                     "type": "string",

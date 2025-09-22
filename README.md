@@ -32,7 +32,7 @@
 
 ```json
 {
-    "bitgetTradingview.pairs": ["BTC-USDT-SWAP", "ETH-USDT-SWAP"],  // 要监控的交易对
+    "bitgetTradingview.pairs": ["BTCUSDT", "ETHUSDT"],  // 要监控的交易对
     "bitgetTradingview.displayMode": "row",                // 显示模式：row（横向排列）或 carousel（轮播）
     "bitgetTradingview.carouselInterval": 5000,             // 轮播间隔时间（毫秒）
     "bitgetTradingview.abbreviation": "disable"             // 是否启用缩写显示
@@ -43,9 +43,9 @@
 
 1. `bitgetTradingview.pairs`
    - 类型：字符串数组
-   - 默认值：`["BTC-USDT-SWAP", "ETH-USDT-SWAP"]`
-   - 说明：需要监控的交易对列表,其中'-SWAP'表示永续合约
-   - 示例：`["BTC-USDT-SWAP", "ETH-USDT", "DOT-USDT"]`
+   - 默认值：`["BTCUSDT", "ETHUSDT"]`
+   - 说明：需要监控的交易对列表, 默认就是永续合约，现货暂不支持
+   - 示例：`["BTCUSDT", "ETHUSDT", "DOTUSDT"]`
 
 2. `bitgetTradingview.displayMode`
    - 类型：字符串
@@ -60,17 +60,6 @@
    - 默认值：5000
    - 单位：毫秒
    - 说明：轮播模式下切换交易对的时间间隔
-
-4. `bitgetTradingview.abbreviation`
-   - 类型：字符串
-   - 可选值：`"enable"` 或 `"disable"`
-   - 默认值：`"disable"`
-   - 说明：是否在状态栏以缩写模式显示交易对的名称，这可以显著缩短在状态栏上占用的长度，启用该设置时插件会按照以下规则自动生成缩写:
-     - 默认使用交易对中第一个'-'字符前的部分
-       - 示例：仅监控'ETH-USDT'交易对时,该交易对在状态栏的显示将缩写为'ETH'
-     - 当要监控的交易对中存在相同的首段时，会对"-SWAP"结尾的交易对将添加"-S"后缀
-       - 示例：同时监控'ETH-USDT-SWAP'和'ETH-USDT'交易对时，会将'ETH-USDT-SWAP'缩写为'ETH-S'，并将'ETH-USDT'缩写为'ETH'
-     - 如果以上策略无法解决缩写后的重复问题，将自动回退到显示完整交易对名称
 
 ## 使用方法
 
